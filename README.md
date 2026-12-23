@@ -17,6 +17,21 @@ This project implements a Metro Line Station Manager using Doubly Linked List (D
 - Doubly Linked List
 - Circular Doubly Linked List
 
+## Time Complexity
+
+| Operation | Time Complexity |
+|---|---|
+| Add station | O(1) |
+| Insert station | O(n) |
+| Delete station | O(n) |
+| Search station | O(n) |
+| Display stations | O(n) |
+| Count stations | O(n) |
+| Convert to Circular DLL | O(1) |
+
+## Space Complexity
+O(n), where n is the number of metro stations.
+
 ## Programming Language
 C
 
